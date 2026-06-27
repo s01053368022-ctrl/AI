@@ -1,0 +1,6 @@
+{
+  "name": "국민취업지원제도 AI 상담 컨설팅 시스템",
+  "description": "국민취업지원제도 구직자의 이력 데이터, 취업 목표, 1회기 관찰 특성을 연계 분석하여 내담자 맞춤형 상담 전략, 회기별 가이드라인(역량 행동형/심리 지지형), Word 호환 보고서 텍스트를 생성하는 전문 상담 지원 플랫폼입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
